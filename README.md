@@ -1,30 +1,33 @@
-# Hi there! 👋 I'm Stanislav Tatynets
+# Hey, I'm Stanislav 👋
 
-### 🎯 Python Backend Developer  
-🔧 **Skills:** Django | FastAPI | PostgreSQL | REST API  
-💻 Passionate about building scalable backend solutions.  
-🌟 Always learning and open to new opportunities!  
+**AI Automation & JavaScript Developer**  
+📍 Prague, Czech Republic
 
----
+I build practical automations and AI-powered tools that help simplify everyday tasks and business workflows.
 
-## 🏆 Featured Projects
+### 🚀 Current Projects
 
-### 🛒 **E-Commerce Website** (🚧 In Development)
-A fully functional e-commerce platform built with **Django**, featuring:
+**WordFlow AI — English Vocabulary Companion**
 
-- ✅ User authentication and roles.
-- 🔍 Product catalog with filtering and search.
-- 💳 Integrated payment gateway (Stripe).
-- ⚠️ **Currently in development – new features coming soon!**  
+A Chrome extension I'm developing to make learning English easier:
+- Save English words directly from websites.
+- Translate and explain words using the OpenAI API.
+- Practice with three learning modes.
+- Remember vocabulary using spaced repetition.
 
-[🔗 View Repository](#)  
+**Tech:** JavaScript, Node.js, Chrome Extensions, OpenAI API.
 
----
+**Workflow Automations**
 
-### 📬 Contact Me
-📍 **Location:** Prague, Czech Republic 🇨🇿  
-📩 **Email:** [stasikgazij@gmail.com](mailto:stasikgazij@gmail.com)  
+- Lead management using Make, Google Sheets, Gmail, and Telegram.
+- Work time tracking using n8n, iPhone NFC, webhooks, and SQLite.
 
----
+### 🛠 Tech & Tools
 
-⭐ *Feel free to connect with me and check out my repositories!*  
+JavaScript · Node.js · n8n · Make · OpenAI API · REST APIs · Webhooks · Google Sheets · SQLite
+
+### 🎯 My Goals
+
+Build useful automation solutions, develop AI-powered applications, and grow my portfolio through real-world projects.
+
+**Open to connecting about automation and AI-powered workflows.**
